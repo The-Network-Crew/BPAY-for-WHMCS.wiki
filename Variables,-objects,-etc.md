@@ -11,3 +11,5 @@ rhBpayAdminViewInvoice
 rhBpayClientSummaryAdminArea
 
 $crn = generateBpayRef($clientID);
+
+get_appearance_settings / e
