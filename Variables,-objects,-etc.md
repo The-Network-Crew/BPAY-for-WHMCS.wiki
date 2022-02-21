@@ -8,4 +8,6 @@ $health_check = health_check()
 
 rhBpayAdminViewInvoice
 
+rhBpayClientSummaryAdminArea
+
 $crn = generateBpayRef($clientID);
