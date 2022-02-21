@@ -8,11 +8,17 @@ Compatibility was previously expanded on, however invocation/sync of Clients-to-
 // add_hook("ClientAdd",1,"InvoiceCreation");
 
 // HOOKS to ADD
+
 // Invoice creation - http://docs.whmcs.com/Hooks:InvoiceCreation
+
 // Invoice gets made unpaid again from other status - http://docs.whmcs.com/Hooks:InvoiceUnpaid
+
 // Admin view Invoice outside PDF - http://docs.whmcs.com/Hooks:ViewInvoiceDetailsPage
+
 // Client creation - http://docs.whmcs.com/Hooks:ClientAdd
+
 // Client Summary Admin Page - http://docs.whmcs.com/Hooks:AdminAreaClientSummaryPage
+
 // Client home page (client CRM mode only) - http://docs.whmcs.com/Hooks:ClientAreaHomepage
-//
+
 // need to check if bpay prefs have this turned on or not (view invoice hook).
